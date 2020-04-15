@@ -6,4 +6,4 @@
 
 ## Git based Backend
 
-* Allow to filter entries using gti-grep
+* Allow to filter entries using git-grep
